@@ -147,21 +147,6 @@ A JavaScript-based project focused on the problem of identifying potentially mis
 
 ---
 
-## `05` — GITHUB STATISTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shreyasgowda23cse-crypto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgowda23cse-crypto&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" width="41%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=shreyasgowda23cse-crypto&theme=tokyonight&hide_border=true&background=0D1117" width="75%" />
-
-</div>
-
----
 
 ## `06` — CURRENT MISSION
 
