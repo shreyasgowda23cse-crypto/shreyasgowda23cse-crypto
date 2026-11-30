@@ -1,108 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,25:0c1a35,55:123b64,80:087e9e,100:22d3ee&height=300&section=header&text=SHREYAS%20GOWDA%20S%20M&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE.%20BUILDING%20WHAT%20MATTERS.&descSize=15&descAlignY=59&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,70:0e7490,100:22d3ee&height=300&section=header&text=SHREYAS%20GOWDA%20S%20M&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=ENGINEERING%20INTELLIGENCE%20%E2%80%A2%20SHIPPING%20REAL%20SYSTEMS&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=850&height=50&lines=GENERATIVE+AI+%2F+COMPUTER+VISION+%2F+BACKEND;I+TURN+COMPLEX+IDEAS+INTO+WORKING+SYSTEMS.;FROM+RAW+VIDEO+TO+INTELLIGENT+RISK+SIGNALS.;FROM+UNSTRUCTURED+DATA+TO+GROUNDED+AI.;NOT+JUST+EXPERIMENTING.+ENGINEERING." alt="Engineering identity"/>
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/shreyas-gowda-s-m-04b18a395"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/shreyasgowda23cse-crypto"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/CLASS_OF-2027-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BASED_IN-BENGALURU-0E7490?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-22C55E?style=for-the-badge"/>
+<a href="https://github.com/shreyasgowda23cse-crypto">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1100&color=22D3EE&center=true&vCenter=true&width=820&height=55&lines=Generative+AI+%E2%80%A2+Computer+Vision+%E2%80%A2+Backend;I+build+AI+systems+that+actually+ship.;From+raw+video+to+real-time+risk+signals.;From+documents+to+grounded+LLM+answers.;Think+beyond+the+obvious.+Engineer+beyond+the+expected." alt="typing" />
+</a>
 
 <br/><br/>
 
-**[ MIND ](#01--the-mind-behind-the-machine)  ·  [ ARSENAL ](#02--engineering-arsenal)  ·  [ WORK ](#03--selected-engineering-work)  ·  [ BEYOND ](#04--beyond-the-code)  ·  [ NEXT ](#05--the-next-version)**
+![Open To Work](https://img.shields.io/badge/OPEN_TO_WORK-AI_%7C_GenAI_%7C_Backend-22c55e?style=for-the-badge&labelColor=020617)
+![Batch](https://img.shields.io/badge/CSE-Class_of_2027-0891b2?style=for-the-badge&labelColor=020617)
+![Base](https://img.shields.io/badge/Bengaluru-India-172554?style=for-the-badge&labelColor=020617)
+
+<br/>
+
+<a href="https://linkedin.com/in/shreyas-gowda-s-m-04b18a395"><img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/shreyasgowda23cse-crypto?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:164e63&height=65&section=header&text=01%20%2F%20THE%20MIND%20BEHIND%20THE%20MACHINE&fontSize=19&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0e7490,100:22d3ee&height=70&section=header&text=%E2%9A%A1%20WHO%20AM%20I&fontSize=32&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-<br/>
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=500&color=22D3EE&background=020617&center=false&vCenter=true&multiline=true&repeat=false&width=820&height=250&lines=%24+whoami;%3E+Shreyas+Gowda+S+M;+;%24+cat+identity.txt;%3E+Computer+Science+Engineer+%7C+2027;%3E+AI+Systems+Builder;%3E+Problem+Solver+by+obsession;+;%24+status;%E2%97%8F+OPEN+TO+WORK+%E2%96%88" alt="terminal"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1800&pause=650&color=22D3EE&background=020617&center=true&vCenter=true&multiline=true&repeat=false&width=950&height=390&lines=%E2%96%88+INITIALIZING+ENGINEERING+IDENTITY...;%24+whoami;%3E+SHREYAS+GOWDA+S+M;%24+cat+core.txt;%3E+GENERATIVE+AI+%7C+COMPUTER+VISION+%7C+BACKEND;%24+./build_intelligence.sh;%3E+Perceive.+Reason.+Engineer.+Deploy.;%24+cat+philosophy.txt;%3E+I+don't+just+write+code.+I+engineer+systems.;%3E+From+raw+data+to+real-world+intelligence.;%3E+From+complex+problems+to+working+solutions.;%24+cat+mission.txt;%3E+BUILD+WHAT+DOESN'T+EXIST+YET.;%24+system.status;%E2%97%8F+OPEN+TO+AI+%2F+GenAI+%2F+SOFTWARE+OPPORTUNITIES;%E2%96%88+SYSTEM+READY+%E2%80%94+THE+NEXT+BUILD+STARTS+NOW." alt="Shreyas — Engineering Identity Terminal"/>
 
 </div>
 
-
 <br/>
 
-### I don't want to simply use technology. I want to understand it, engineer it, and make it useful.
+### ▰▰▰ SYSTEM SPECS ▰▰▰
 
-I'm Shreyas Gowda S M, a Computer Science Engineering student at **Cambridge Institute of Technology, Bengaluru (2027)**. My work sits at the intersection of **Generative AI, Computer Vision and Backend Systems**.
+| | |
+|:--|:--|
+| 🧠 **CORE** | Generative AI · LLMs · RAG · Prompt Engineering |
+| 👁️ **VISION** | YOLO · DeepSORT · Crowd Density · Tracking |
+| ⚙️ **ENGINE** | Python · Flask · REST APIs |
+| 🌐 **INTERFACE** | React · JavaScript |
+| 🎓 **ORIGIN** | CSE · Cambridge Institute of Technology · 2027 |
+| 🎯 **OBJECTIVE** | AI Engineering · GenAI · Software Development |
 
-What excites me is taking something complicated and making it actually work:
+</div>
 
-- 📹 Turning camera footage into meaningful crowd-monitoring intelligence.
-- 🔎 Building retrieval systems that make LLM answers grounded and reliable.
-- 🔌 Connecting models, APIs and interfaces into complete applications.
-- 🌍 Exploring how intelligent systems can solve problems beyond the screen.
+I take hard problems, like detecting crowd danger from live video or making LLMs trustworthy with retrieval, and turn them into working software.
 
-I care about what happens behind the interface: the architecture, the experiments, the failures, the debugging, and the decisions that eventually make a system work.
+---
 
-**I am here to build, break, understand, improve, and build again.**
+<div align="center">
 
-<br/>
+## 🧬 CAPABILITY MAP
+
+</div>
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0c1a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#e6fbff','lineColor':'#22d3ee','secondaryColor':'#123b64','tertiaryColor':'#030712'}}}%%
-flowchart LR
-    A["🎯 Define the real problem"] --> B["🔬 Research"]
-    B --> C["⚡ Prototype fast"]
-    C --> D["📊 Measure"]
-    D -->|not good enough| B
-    D -->|solid| E["🚀 Integrate and ship"]
-    E --> F["🔁 Iterate"]
+mindmap
+  root((SHREYAS))
+    Generative AI
+      LLM Applications
+      RAG Architectures
+      Prompt Engineering
+      Embeddings and Vector Search
+      Retrieval Evaluation
+    Computer Vision
+      YOLO Detection
+      DeepSORT Tracking
+      Crowd Density
+      Risk Estimation
+    Machine Learning
+      Deep Learning
+      LSTM Sequence Models
+      Model Evaluation
+    Software Engineering
+      Python Backends
+      Flask REST APIs
+      React Frontends
+      Full Stack Integration
 ```
 
 <div align="center">
 
+<img src="https://skillicons.dev/icons?i=py,js,react,flask,opencv,git,github,vscode&theme=dark" /><br/><br/>
 
-<img src="https://img.shields.io/badge/MINDSET-PROBLEM_FIRST-0e7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/APPROACH-END--TO--END-164e63?style=flat-square"/>
-<img src="https://img.shields.io/badge/DRIVE-CONTINUOUS_EVOLUTION-155e75?style=flat-square"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:164e63&height=65&section=header&text=02%20%2F%20ENGINEERING%20ARSENAL&fontSize=21&fontColor=ffffff" width="100%"/>
-
-<br/>
-
-### THE TOOLS BEHIND THE IDEAS
-
-<img src="https://skillicons.dev/icons?i=python,js,react,flask,opencv,git,github,vscode&theme=dark&perline=8"/>
-
-</div>
-
-<br/>
-
-| DOMAIN | TECHNOLOGIES & FOCUS |
-|:---|:---|
-| 🤖 **Generative AI** | LLMs · Prompt Engineering · OpenAI API |
-| 🔎 **RAG Engineering** | Embeddings · Vector Search · Hybrid Retrieval · Reranking |
-| 👁️ **Computer Vision** | YOLO · OpenCV · DeepSORT · Object Tracking |
-| 🧠 **Machine Learning** | Deep Learning · LSTM · Model Evaluation |
-| ⚙️ **Backend Engineering** | Python · Flask · REST APIs |
-| 🌐 **Frontend Engineering** | React · JavaScript |
-| 🧰 **Development** | Git · GitHub · VS Code |
-
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LLM_APPLICATIONS-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/COMPUTER_VISION-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/REST_ARCHITECTURE-164E63?style=for-the-badge"/>
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black)
+![DeepSORT](https://img.shields.io/badge/DeepSORT-0891b2?style=for-the-badge&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-172554?style=for-the-badge&logoColor=white)
 
 </div>
 
@@ -110,199 +100,192 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:164e63&height=65&section=header&text=03%20%2F%20SELECTED%20ENGINEERING%20WORK&fontSize=19&fontColor=ffffff" width="100%"/>
-
-<br/>
-
-*Ideas are interesting. Working systems are better.*
+## 🛠️ HOW I BUILD
 
 </div>
 
-## 🔴 01 — CrowdVision AI
+```mermaid
+flowchart LR
+    A[🎯 Define the real problem] --> B[🔬 Research approaches]
+    B --> C[⚡ Prototype fast]
+    C --> D[📊 Measure and evaluate]
+    D -->|not good enough| B
+    D -->|solid| E[🚀 Integrate and ship]
+    E --> F[🔁 Iterate]
+```
 
+| Principle | What it means |
+|:--|:--|
+| 🎯 **Problem first** | Tech is a tool. The problem decides the stack. |
+| 📊 **Measure, don't guess** | If it can't be evaluated, it can't be improved. |
+| 🧩 **End to end** | Model, API, UI. A system only counts when it runs. |
+| 🔁 **Relentless iteration** | Ship, learn, refine, repeat. |
+
+---
+
+<div align="center">
+
+## 🚀 FLAGSHIP PROJECTS
+
+</div>
+
+### 🔴 CrowdVision AI
 **AI-Powered Crowd Monitoring & Stampede Risk Estimation**
 
-<sub>COMPUTER VISION · DEEP LEARNING · REAL-TIME MONITORING</sub>
-
-> What if a camera could do more than record an incident? What if it could help identify warning signs before one happens?
-
-| | |
-|:--|:--|
-| **Problem** | Crowd incidents are noticed too late. |
-
-| **Approach** | Detect and track people, estimate density, analyse movement, and surface risk. |
-| **Output** | A Flask API feeding a React dashboard. |
+> Turning raw camera feeds into real-time crowd-safety intelligence.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0c1a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#e6fbff','lineColor':'#22d3ee'}}}%%
 flowchart LR
-    A["📹 Video Input"] --> B["YOLO Detection"]
-    B --> C["DeepSORT Tracking"]
-    C --> D["Crowd Density"]
-    C --> E["LSTM Movement Analysis"]
-    D --> F["Risk Estimation"]
+    A[📹 Video Feed] --> B[YOLO Detection]
+    B --> C[DeepSORT Tracking]
+    C --> D[Density Estimation]
+    C --> E[LSTM Movement Analysis]
+    D --> F{Risk Engine}
     E --> F
-    F --> G["Flask REST API"]
-    G --> H["React Dashboard"]
+    F --> G[Flask API]
+    G --> H[⚛️ React Dashboard]
 ```
 
-- YOLO-based person detection
-- DeepSORT multi-object tracking
-- Crowd counting and density estimation
-- LSTM-based movement analysis
-- Flask backend and React dashboard integration
+<details>
+<summary><b>🔍 Engineering deep dive</b></summary>
 
-**TECH STACK:** `Python` `OpenCV` `YOLO` `DeepSORT` `LSTM` `Flask` `React`
+<br/>
 
-<a href="https://github.com/shreyasgowda23cse-crypto/CrowdVision-AI"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-DC2626?style=for-the-badge&logo=github&logoColor=white"/></a>
+- 👥 Crowd counting and density estimation
+- 🎯 YOLO-based detection with DeepSORT multi-object tracking
+- 📈 LSTM-based movement and behaviour analysis
+- 🔌 Flask backend integrated with a React frontend
 
----
+**Stack:** `Python` `Flask` `OpenCV` `YOLO` `DeepSORT` `LSTM` `React`
 
-## 🔵 02 — RAG Evaluation Harness
+</details>
 
-**Retrieval-Augmented Generation & Evaluation Framework**
+[![Repo](https://img.shields.io/badge/EXPLORE-CrowdVision_AI-DC2626?style=for-the-badge&logo=github)](https://github.com/shreyasgowda23cse-crypto/CrowdVision-AI)
 
+<br/>
 
-<sub>GENERATIVE AI · INFORMATION RETRIEVAL · LLM EVALUATION</sub>
+### 🔵 RAG Evaluation Harness
+**Retrieval-Augmented Generation & LLM Evaluation**
 
-> A language model is only as useful as the information it retrieves. I wanted to understand how to make that retrieval better.
-
-| | |
-|:--|:--|
-| **Problem** | LLMs answer confidently even when the retrieved context is weak. |
-| **Approach** | Compare chunking, BM25, semantic, hybrid and reranked retrieval side by side. |
-| **Output** | A harness that evaluates retrieval quality and LLM responses. |
+> Because "it feels better" isn't a metric. Compare retrieval strategies head to head.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0c1a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#e6fbff','lineColor':'#22d3ee'}}}%%
-flowchart TD
-    A["📄 PDF Documents"] --> B["Document Chunking"]
-    B --> C["Embedding Generation"]
-    C --> D[("Vector Database")]
-    B --> E["BM25 Index"]
-    D --> F["Hybrid Retrieval"]
+flowchart LR
+    A[📄 PDFs] --> B[Chunking]
+    B --> C[Embeddings]
+    C --> D[(Vector Store)]
+    B --> E[BM25 Index]
+    D --> F[Hybrid Retrieval]
     E --> F
-    F --> G["Cross-Encoder Reranking"]
-    G --> H["LLM Generation"]
-    H --> I["Evaluation"]
+    F --> G[Cross-Encoder Rerank]
+    G --> H[LLM Answer]
+    H --> I[📊 Evaluation]
 ```
 
-- PDF ingestion and document chunking
-- Semantic retrieval and BM25 experiments
-- Hybrid retrieval architecture
-- Cross-encoder reranking
-- LLM response generation and retrieval evaluation
+<details>
+<summary><b>🔍 Engineering deep dive</b></summary>
 
-**TECH STACK:** `Python` `LangChain` `OpenAI API` `Embeddings` `Vector DB` `BM25` `Cross-Encoders`
+<br/>
 
+- 📥 PDF ingestion and intelligent chunking
+- 🔎 BM25 vs semantic vs hybrid retrieval experiments
+- 🎖️ Cross-encoder reranking
+- ✅ LLM-based response generation and evaluation
 
----
+**Stack:** `Python` `LangChain` `Embeddings` `Vector DB` `BM25` `Cross-Encoders` `OpenAI API`
 
-## 🟣 03 — Python GenAI Tutor
+</details>
 
-**An Interactive AI-Powered Learning Assistant**
+<br/>
 
-<sub>PYTHON · PROMPT ENGINEERING · LLM APPLICATIONS</sub>
+### 🟣 Python GenAI Tutor
+**Interactive Generative AI Learning Assistant**
 
-> Making difficult technical concepts easier to understand through structured AI-generated explanations.
+> An LLM tutor that breaks technical topics into clear, beginner-friendly explanations.
 
-A lightweight conversational learning assistant that takes a technical topic and uses an LLM to produce beginner-friendly explanations.
+<details>
+<summary><b>🔍 Engineering deep dive</b></summary>
 
-- Topic-based interactive learning
-- Structured prompt design for consistent output
-- OpenAI API integration
-- Command-line interaction
+<br/>
 
-**TECH STACK:** `Python` `OpenAI API` `Prompt Engineering`
+- 💬 Interactive topic-based learning
+- 🧩 Structured prompt engineering for consistent output
+- 🔗 OpenAI API integration, command-line interface
 
----
+**Stack:** `Python` `OpenAI API` `Prompt Engineering`
 
-## 🟢 04 — Fake News Detector
+</details>
 
-**A Web Application for News Credibility Assessment**
+<br/>
 
-<sub>WEB DEVELOPMENT · INFORMATION INTEGRITY</sub>
+### 🟢 Fake News Detector
+**Information Integrity, Engineered**
 
-> Exploring how software can help people approach online information more critically.
+> A user-facing application tackling the news credibility problem.
 
-- News credibility assessment
-- User-facing web application
-- Frontend implementation
+<details>
+<summary><b>🔍 Project focus</b></summary>
 
+<br/>
 
-**TECH STACK:** `JavaScript`
+- 📰 Automated news credibility assessment
+- 🖥️ Built as a usable web application
 
-<a href="https://github.com/shreyasgowda23cse-crypto/Fake-news-detector"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-16A34A?style=for-the-badge&logo=github&logoColor=white"/></a>
+**Stack:** `JavaScript`
+
+</details>
+
+[![Repo](https://img.shields.io/badge/EXPLORE-Fake_News_Detector-16A34A?style=for-the-badge&logo=github)](https://github.com/shreyasgowda23cse-crypto/Fake-news-detector)
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:164e63&height=65&section=header&text=04%20%2F%20BEYOND%20THE%20CODE&fontSize=20&fontColor=ffffff" width="100%"/>
-
-### EXPERIMENTS · HACKATHONS · IDEAS
-
-*Engineering curiosity doesn't stop at the projects section.*
+## 🏆 HACKATHON & IDEATHON BUILDS
 
 </div>
 
-| PROJECT | ENGINEERING DIRECTION |
-|:---|:---|
-| 🛰️ **IRIS** | Infrared image colorization, built for the ISRO Bharatiya Antariksh Hackathon |
+| Project | What it is |
+|:--|:--|
+| 🛰️ **IRIS** | Infrared image colorization system, built for the ISRO Bharatiya Antariksh Hackathon |
 | 🛡️ **KAVACH AI** | Safety-aware route recommendation |
 | 🌍 **BhoomiFind AI** | AI-powered land discovery platform |
-| 👕 **FitTwin** | Digital-twin fitting and virtual try-on concept |
+| 👕 **FitTwin** | Digital-twin fit and try-on concept for e-commerce |
 | 🏭 **AssetBrain** | Industrial AI platform concept |
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,100:164e63&height=65&section=header&text=05%20%2F%20THE%20NEXT%20VERSION&fontSize=21&fontColor=ffffff" width="100%"/>
-
-### THE ROAD AHEAD
-
+## 🎯 MISSION
 
 </div>
 
-```text
-[01]  Deepen my understanding of Generative AI and LLMs.
-[02]  Engineer more reliable RAG architectures.
-[03]  Strengthen backend and system design fundamentals.
-[04]  Build and deploy production-oriented AI applications.
-[05]  Collaborate with people solving meaningful problems.
-```
-
-Every project exposes something I don't know. Every failure gives me something to investigate. Every new system gives me another chance to improve.
-
-**The objective is not to know everything. It is to become better at engineering every single day.**
+- [x] Build real Computer Vision and GenAI systems end to end
+- [ ] Master advanced LLM and RAG architectures
+- [ ] Level up system design and backend engineering at scale
+- [ ] Turn every experiment into a deployed product
+- [ ] Join a team building AI that matters
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030712,50:0e7490,100:22d3ee&height=100&section=header&text=THE%20WORK%20SPEAKS.&fontSize=32&fontColor=ffffff&fontAlignY=48" width="100%"/>
+> ### *"Think beyond the obvious. Engineer beyond the expected."*
+
+I value curiosity, consistency, critical thinking, and the discipline to keep improving.
 
 <br/>
 
-### OPEN TO OPPORTUNITIES
+## 🤝 LET'S BUILD SOMETHING GREAT
 
-**AI Engineering · Generative AI · Computer Vision · Backend Development**
+**Open to AI Engineering · Generative AI · Software Development**
 
-Cambridge Institute of Technology · Bengaluru, India · 2027
-
-<br/>
-
-<a href="https://linkedin.com/in/shreyas-gowda-s-m-04b18a395"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-
-<a href="https://github.com/shreyasgowda23cse-crypto"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/shreyas-gowda-s-m-04b18a395"><img src="https://img.shields.io/badge/LINKEDIN-Message_Me-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://github.com/shreyasgowda23cse-crypto"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github"/></a>
 
 <br/><br/>
 
-<sub>BUILT WITH CURIOSITY. REFINED THROUGH ENGINEERING. ALWAYS EVOLVING.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,35:0e7490,70:172554,100:030712&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,40:0e7490,70:172554,100:020617&height=140&section=footer" width="100%" />
 
 </div>
