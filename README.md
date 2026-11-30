@@ -29,7 +29,65 @@
 
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1800&pause=650&color=22D3EE&background=020617&center=true&vCenter=true&multiline=true&repeat=false&width=950&height=390&lines=%E2%96%88+INITIALIZING+ENGINEERING+IDENTITY...;%24+whoami;%3E+SHREYAS+GOWDA+S+M;%24+cat+core.txt;%3E+GENERATIVE+AI+%7C+COMPUTER+VISION+%7C+BACKEND;%24+./build_intelligence.sh;%3E+Perceive.+Reason.+Engineer.+Deploy.;%24+cat+philosophy.txt;%3E+I+don't+just+write+code.+I+engineer+systems.;%3E+From+raw+data+to+real-world+intelligence.;%3E+From+complex+problems+to+working+solutions.;%24+cat+mission.txt;%3E+BUILD+WHAT+DOESN'T+EXIST+YET.;%24+system.status;%E2%97%8F+OPEN+TO+AI+%2F+GenAI+%2F+SOFTWARE+OPPORTUNITIES;%E2%96%88+SYSTEM+READY+%E2%80%94+THE+NEXT+BUILD+STARTS+NOW." alt="Shreyas — Engineering Identity Terminal"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0c2948,100:0891b2&height=85&section=header&text=WHO%20IS%20SHREYAS%3F&fontSize= thirty&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=850&height=45&lines=NOT+JUST+ANOTHER+DEVELOPER.;AN+ENGINEER+IN+THE+MAKING.;OBSESSED+WITH+WHAT+TECHNOLOGY+CAN+BECOME." />
+
+<br/>
+
+# SHREYAS GOWDA S M
+
+### COMPUTER SCIENCE ENGINEER · AI SYSTEMS BUILDER
+
+<br/>
+
+</div>
+
+I am a Computer Science Engineering student at **Cambridge Institute of Technology, Bengaluru (2027)**, driven by a fascination with artificial intelligence and the engineering behind it.
+
+I don't see AI as just a tool that generates answers. I see it as an opportunity to build systems that can **perceive, understand, reason and solve real-world problems.**
+
+My work revolves around three worlds:
+
+<details open>
+<summary><b>◈ GENERATIVE INTELLIGENCE</b></summary>
+
+LLMs, RAG architectures, embeddings, retrieval systems and prompt engineering.
+</details>
+
+<details open>
+<summary><b>◈ MACHINE PERCEPTION</b></summary>
+
+Computer vision, YOLO, object tracking, crowd analysis and deep learning.
+</details>
+
+<details open>
+<summary><b>◈ SOFTWARE ENGINEERING</b></summary>
+
+Python backends, REST APIs, React interfaces and end-to-end application development.
+</details>
+
+<br/>
+
+<div align="center">
+
+### HOW I THINK
+
+**QUESTION EVERYTHING.**
+
+**UNDERSTAND THE SYSTEM.**
+
+**BUILD THE SOLUTION.**
+
+**MAKE IT BETTER.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0891b2,100:020617&height=2&section=footer" width="75%"/>
+
+<sub>CURIOUS BY NATURE. ENGINEERED BY EXPERIENCE. DRIVEN BY POSSIBILITY.</sub>
 
 </div>
 
