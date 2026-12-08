@@ -1,148 +1,136 @@
+ <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0c1a35,60:0c4a6e,85:0891b2,100:22d3ee&height=230&section=header&text=SHREYAS%20GOWDA%20S%20M&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20ENGINEERING%20%7C%20GENERATIVE%20AI%20%7C%20LLMs&descAlignY=58&descSize=16" width="100%"/>
 
-\<div align="center">
+# Shreyas Gowda S M
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0c1a35,60:0c4a6e,85:0891b2,100:22d3ee&height=250&section=header&text=Shreyas%20Gowda%20S%20M&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20GENAI%20%7C%20LLM%20ENGINEER&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,30:0c1a35,60:0c4a6e,85:0891b2,100:22d3ee\&height=250\&section=header\&text=Shreyas%20Gowda%20S%20M\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=AI%20%7C%20GENAI%20%7C%20LLM%20ENGINEER\&descAlignY=58\&descSize=17)" width="100%"/>
+### AI/ML Engineer | Generative AI | Python
 
-# Hey, I'm Shreyas Gowda 👋
+*Building intelligent systems. Exploring what's possible with AI.*
 
-### AI/ML Engineer | Generative AI | LLMs | Python
+<br/>
 
-Building intelligent systems that solve real-world problems.
+<a href="https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/shreyasgowda23cse-crypto"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:shreyasgowda.23cse@cambridge.edu.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-\<a href="[https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395](https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/shreyasgowda23cse-crypto](https://github.com/shreyasgowda23cse-crypto)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="mailto\:shreyasgowda.23cse\@cambridge.edu.in"> \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\</div>
+</div>
 
 ---
 
 ## 🧠 About Me
 
-- 🎓 Final-year Computer Science Engineering student.
+- 🎓 Computer Science and Engineering student, Cambridge Institute of Technology.
 - 🤖 Interested in Artificial Intelligence and Generative AI.
-- 🧩 Exploring Large Language Models, RAG and AI Agents.
-- 🐍 Working with Python and AI-powered applications.
-- 🔍 Interested in intelligent retrieval systems and practical AI engineering.
-- 🚀 Focused on building production-oriented AI projects.
-- 🌍 Open to Graduate Software Engineer, AI Engineer and GenAI opportunities.
+- 🧩 Exploring LLMs, Retrieval-Augmented Generation (RAG) and AI Agents.
+- 🐍 Building AI-powered applications using Python.
+- 🔍 Interested in information retrieval, model evaluation and intelligent systems.
+- 🌍 Open to AI Engineer, GenAI Engineer and Graduate Software Engineer opportunities.
 
 ---
 
-## ⚡ Tech Stack
+## ⚡ Technical Skills
 
-**Programming Languages**
+**Programming**
 
+<img src="https://skillicons.dev/icons?i=python,javascript&theme=dark" />
 
+**AI / Machine Learning / GenAI**
 
-**AI / Machine Learning**
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-0A9396?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-7C3AED?style=for-the-badge"/>
 
+**Frameworks and Tools**
 
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
 
-\
-
-
-**GenAI Frameworks & Tools**
-
-
-
-\
-
-
-**Development Tools**
-
-
-
-\
-
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. RAG-Based Document Intelligence System
+### 01. PDF RAG Question Answering
 
-An AI-powered application that retrieves relevant information from documents and generates context-grounded answers.
+<a href="https://github.com/shreyasgowda23cse-crypto/PDF-RAG-Question-Answering">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00B4D8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Tech:** Python, LangChain, FAISS, Hugging Face, Ollama, Gemma 3.
+An intelligent document question-answering system using Retrieval-Augmented Generation.
 
-- PDF document ingestion and processing.
-- Text chunking and embedding generation.
+**Tech Stack:** Python · LangChain · FAISS · Hugging Face · Ollama · Gemma 3
+
+- PDF ingestion and text processing.
+- Document chunking and embedding generation.
 - Semantic similarity-based retrieval.
-- Context-aware LLM response generation.
-- Retrieval evaluation and faithfulness evaluation.
+- Context-grounded LLM response generation.
+- Retrieval and faithfulness evaluation.
 
-### 2. CrowdVision AI – Crowd Monitoring System
+### 02. CrowdVision AI
 
-An AI-based crowd analysis system designed to estimate crowd density and identify potential congestion risks.
+<a href="https://github.com/shreyasgowda23cse-crypto/CrowdVision-AI">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00B4D8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Tech:** Python, YOLO, DeepSORT, LSTM, Flask, React.
+AI-powered crowd counting and stampede risk estimation using computer vision and deep learning.
+
+**Tech Stack:** Python · YOLO · DeepSORT · LSTM · Flask · React
 
 - Computer vision-based crowd detection.
 - Multi-object tracking.
 - Crowd movement analysis.
-- Risk estimation and visualisation.
-
-### 3. Python GenAI Tutor
-
-An interactive AI-powered learning assistant designed to explain programming concepts to beginners.
-
-**Tech:** Python, OpenAI API, Prompt Engineering.
-
-- Beginner-friendly explanations.
-- Structured AI-generated responses.
-- Interactive learning experience.
+- Crowd density and risk estimation.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=shreyasgowda23cse-crypto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=shreyasgowda23cse-crypto\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyasgowda23cse-crypto&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgowda23cse-crypto&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgowda23cse-crypto\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgowda23cse-crypto&layout=compact&theme=tokyonight&hide_border=true"/>
 
-\<img src="[https://streak-stats.demolab.com?user=shreyasgowda23cse-crypto&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shreyasgowda23cse-crypto\&theme=tokyonight\&hide_border=true)" width="70%"/>
+<br/><br/>
 
-\</div>
+<img width="70%" src="https://streak-stats.demolab.com?user=shreyasgowda23cse-crypto&theme=tokyonight&hide_border=true"/>
 
----
-
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=shreyasgowda23cse-crypto&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=shreyasgowda23cse-crypto\&theme=tokyo-night\&hide_border=true)" width="100%"/>
-
-\</div>
+</div>
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Currently Exploring
 
-- Building advanced RAG applications.
-- Improving LLM retrieval and evaluation.
-- Exploring AI Agents and agentic workflows.
-- Strengthening Python and software engineering fundamentals.
-- Contributing to open-source projects.
-- Preparing for Graduate Software Engineering opportunities.
+- Advanced Retrieval-Augmented Generation.
+- LLM evaluation and retrieval optimisation.
+- AI Agents and agentic workflows.
+- Python software engineering.
+- Linux and open-source development.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-I'm always interested in connecting with developers, AI enthusiasts and engineers working on meaningful technology.
+<div align="center">
 
-\<div align="center">
+<a href="https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395](https://www.linkedin.com/in/shreyas-gowda-s-m-04b18a395)">LinkedIn\</a> •
-\<a href="[https://github.com/shreyasgowda23cse-crypto](https://github.com/shreyasgowda23cse-crypto)">GitHub\</a> •
-\<a href="mailto\:shreyasgowda.23cse\@cambridge.edu.in">Email\</a>
+<a href="mailto:shreyasgowda.23cse@cambridge.edu.in">
+<img src="https://img.shields.io/badge/Email-Get%20In%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0c4a6e,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:22d3ee,50:0c4a6e,100:020617\&height=120\&section=footer)"/>
+*Building today. Engineering tomorrow.*
 
-**Building today. Engineering tomorrow.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0c4a6e,100:020617&height=120&section=footer" width="100%"/>
 
-\</div>
+</div>
