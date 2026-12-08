@@ -26,25 +26,92 @@
 
 ---
 
-## `whoami`
+## `Know Me`
 
 ```python
-class ShreyasGowda:
-    role        = "Final-year CSE, Cambridge Institute of Technology, Bengaluru"
-    builds      = ["RAG systems", "vision pipelines", "compiler passes", "full-stack AI apps"]
-    stack       = ["Python", "LangChain", "FAISS", "Ollama", "YOLO", "DeepSORT", "LSTM", "Flask", "React"]
-    philosophy  = "If I cannot measure it, I do not ship it."
-    looking_for = ["AI Engineer", "GenAI Engineer", "Software Engineer", "Graduate / Internship roles"]
+from dataclasses import dataclass, field
+
+
+class MeasurementError(Exception):
+    """Raised when something tries to ship without evidence."""
+
+
+@dataclass(frozen=True)
+class Engineer:
+    name: str = "Shreyas Gowda S M"
+    base: str = "Bengaluru, India"
+    education: str = "B.E. Computer Science, Cambridge Institute of Technology (2027)"
+    domains: tuple = ("Generative AI", "Computer Vision", "Systems")
+    stack: tuple = ("Python", "LangChain", "FAISS", "Ollama", "YOLO",
+                    "DeepSORT", "LSTM", "Flask", "React")
+    open_to: tuple = ("AI Engineer", "GenAI Engineer", "Software Engineer",
+                      "Graduate / Internship roles")
+
+    def ship(self, system):
+        """Philosophy, enforced in code: no measurement, no release."""
+        if not system.evaluated:
+            raise MeasurementError(f"{system.name}: not measured, not shipped.")
+        return system
+
+
+me = Engineer()
 ```
 
-<table>
-<tr>
-<td width="25%" align="center"><h3>4</h3><sub>END-TO-END<br/>PROJECTS BUILT</sub></td>
-<td width="25%" align="center"><h3>1</h3><sub>IEEE-FORMAT<br/>RESEARCH PAPER</sub></td>
-<td width="25%" align="center"><h3>Local</h3><sub>PRIVATE LLM<br/>BY DESIGN</sub></td>
-<td width="25%" align="center"><h3>Full stack</h3><sub>MODEL → API<br/>→ INTERFACE</sub></td>
-</tr>
-</table>
+```text
+shreyas@bengaluru:~$ cat profile.txt
+
+  NAME        Shreyas Gowda S M
+  FOCUS       RAG · LLM evaluation · computer vision · compilers
+  SHIPPED     4 end-to-end projects, 1 IEEE-format research paper
+  LLM         runs locally via Ollama, private by design
+  RANGE       model -> API -> interface
+  RULE        if I cannot measure it, I do not ship it
+  STATUS      open to work, class of 2027
+
+shreyas@bengaluru:~$ _
+```
+
+<br/>
+
+<div align="center">
+
+![Projects](https://img.shields.io/badge/PROJECTS-4%20END--TO--END-22d3ee?style=for-the-badge&labelColor=020617)
+![Research](https://img.shields.io/badge/RESEARCH-1%20IEEE--FORMAT%20PAPER-22d3ee?style=for-the-badge&labelColor=020617)
+![LLM](https://img.shields.io/badge/LLM-LOCAL%20%C2%B7%20PRIVATE-22d3ee?style=for-the-badge&labelColor=020617)
+![Range](https://img.shields.io/badge/RANGE-MODEL%20%E2%86%92%20API%20%E2%86%92%20UI-22d3ee?style=for-the-badge&labelColor=020617)
+
+</div>
+
+<br/>
+
+### Capability Map
+
+Every skill below is tied to something I actually built.
+
+| Capability | What I did with it | Proof |
+|:--|:--|:--|
+| **Retrieval (RAG)** | Chunking, embeddings, semantic search, grounded generation | PDF RAG Question Answering |
+| **LLM evaluation** | Separate retrieval and faithfulness measurement | PDF RAG Question Answering |
+| **Local LLM serving** | Gemma 3 on Ollama, no external API | PDF RAG Question Answering |
+| **Detection and tracking** | YOLO detection with DeepSORT identity tracking | CrowdVision AI |
+| **Sequence modelling** | LSTM over movement and density for risk estimation | CrowdVision AI, IEEE-format paper |
+| **Real-time vision** | Multi-camera anomaly detection | Multi-Camera Anomaly Detection |
+| **Systems and compilers** | Compilation stages and optimization passes | Mini Compiler |
+| **Full-stack delivery** | Flask backend with React dashboard | CrowdVision AI |
+
+<br/>
+
+### How I Build
+
+```mermaid
+flowchart LR
+    A([Idea]) --> B[Prototype]
+    B --> C{Measure}
+    C -- fails --> D[Diagnose<br/>retrieval or model?]
+    D --> B
+    C -- passes --> E[Harden<br/>API + interface]
+    E --> F([Ship])
+
 
 ---
 
