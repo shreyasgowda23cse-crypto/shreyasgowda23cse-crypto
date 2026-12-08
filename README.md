@@ -89,21 +89,7 @@ AI-powered crowd counting and stampede risk estimation using computer vision and
 
 ---
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shreyasgowda23cse-crypto&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgowda23cse-crypto&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=shreyasgowda23cse-crypto&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
 
 ## 🎯 Currently Exploring
 
