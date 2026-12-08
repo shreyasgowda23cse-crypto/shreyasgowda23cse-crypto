@@ -26,10 +26,10 @@
 
 ---
 
-## `Know Me`
+## Know Me
 
 ```python
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 
 class MeasurementError(Exception):
@@ -111,7 +111,7 @@ flowchart LR
     D --> B
     C -- passes --> E[Harden<br/>API + interface]
     E --> F([Ship])
-
+```
 
 ---
 
