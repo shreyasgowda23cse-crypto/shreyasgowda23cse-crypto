@@ -28,59 +28,60 @@
 
 ## Know Me
 
-```python
-from dataclasses import dataclass
+<table>
+<tr>
 
+<td width="58%" valign="top">
 
-class MeasurementError(Exception):
-    """Raised when something tries to ship without evidence."""
+<h3>Hi, I'm Shreyas.</h3>
 
+I'm a final-year Computer Science student at **Cambridge Institute of Technology, Bengaluru**, building where **language models meet real systems**.
 
-@dataclass(frozen=True)
-class Engineer:
-    name: str = "Shreyas Gowda S M"
-    base: str = "Bengaluru, India"
-    education: str = "B.E. Computer Science, Cambridge Institute of Technology (2027)"
-    domains: tuple = ("Generative AI", "Computer Vision", "Systems")
-    stack: tuple = ("Python", "LangChain", "FAISS", "Ollama", "YOLO",
-                    "DeepSORT", "LSTM", "Flask", "React")
-    open_to: tuple = ("AI Engineer", "GenAI Engineer", "Software Engineer",
-                      "Graduate / Internship roles")
+I care about one question above all: **does it work, and can I prove it?** That's why my RAG project ships with evaluation, and my vision project ships with tracking and risk logic instead of just detection boxes.
 
-    def ship(self, system):
-        """Philosophy, enforced in code: no measurement, no release."""
-        if not system.evaluated:
-            raise MeasurementError(f"{system.name}: not measured, not shipped.")
-        return system
+> **If I can't measure it, I don't ship it.**
 
+</td>
+<td width="42%" valign="top" align="left">
 
-me = Engineer()
-```
+<img src="https://img.shields.io/badge/FOCUS-RAG%20%C2%B7%20LLM%20Evaluation-0c4a6e?style=for-the-badge&labelColor=020617" alt="Focus"/><br/>
+<img src="https://img.shields.io/badge/VISION-Detection%20%C2%B7%20Tracking%20%C2%B7%20LSTM-0c4a6e?style=for-the-badge&labelColor=020617" alt="Vision"/><br/>
+<img src="https://img.shields.io/badge/SYSTEMS-Compilers%20%C2%B7%20Full--Stack-0c4a6e?style=for-the-badge&labelColor=020617" alt="Systems"/><br/>
+<img src="https://img.shields.io/badge/LLM-Local%20via%20Ollama-0c4a6e?style=for-the-badge&labelColor=020617" alt="LLM"/><br/>
+<img src="https://img.shields.io/badge/EDUCATION-B.E.%20CSE%20%C2%B7%202027-0c4a6e?style=for-the-badge&labelColor=020617" alt="Education"/><br/>
+<img src="https://img.shields.io/badge/STATUS-Open%20to%20Work-22d3ee?style=for-the-badge&labelColor=020617" alt="Status"/>
 
-```text
-shreyas@bengaluru:~$ cat profile.txt
-
-  NAME        Shreyas Gowda S M
-  FOCUS       RAG · LLM evaluation · computer vision · compilers
-  SHIPPED     4 end-to-end projects, 1 IEEE-format research paper
-  LLM         runs locally via Ollama, private by design
-  RANGE       model -> API -> interface
-  RULE        if I cannot measure it, I do not ship it
-  STATUS      open to work, class of 2027
-
-shreyas@bengaluru:~$ _
-```
+</td>
+</tr>
+</table>
 
 <br/>
 
-<div align="center">
+<table>
+<tr>
+<td width="25%" align="center">
+<h2>4</h2>
+<sub><b>END-TO-END</b><br/>PROJECTS BUILT</sub>
+</td>
 
-![Projects](https://img.shields.io/badge/PROJECTS-4%20END--TO--END-22d3ee?style=for-the-badge&labelColor=020617)
-![Research](https://img.shields.io/badge/RESEARCH-1%20IEEE--FORMAT%20PAPER-22d3ee?style=for-the-badge&labelColor=020617)
-![LLM](https://img.shields.io/badge/LLM-LOCAL%20%C2%B7%20PRIVATE-22d3ee?style=for-the-badge&labelColor=020617)
-![Range](https://img.shields.io/badge/RANGE-MODEL%20%E2%86%92%20API%20%E2%86%92%20UI-22d3ee?style=for-the-badge&labelColor=020617)
+<td width="25%" align="center">
+<h2>1</h2>
+<sub><b>IEEE-FORMAT</b><br/>RESEARCH PAPER</sub>
+</td>
+<td width="25%" align="center">
+<h2>Local</h2>
+<sub><b>PRIVATE LLM</b><br/>BY DESIGN</sub>
+</td>
+<td width="25%" align="center">
+<h2>Full Stack</h2>
+<sub><b>MODEL → API</b><br/>→ INTERFACE</sub>
+</td>
+</tr>
+</table>
 
-</div>
+<br/>
+
+**Open to:** AI Engineer · GenAI Engineer · Software Engineer · Graduate and Internship roles
 
 <br/>
 
@@ -95,6 +96,7 @@ Every skill below is tied to something I actually built.
 | **Local LLM serving** | Gemma 3 on Ollama, no external API | PDF RAG Question Answering |
 | **Detection and tracking** | YOLO detection with DeepSORT identity tracking | CrowdVision AI |
 | **Sequence modelling** | LSTM over movement and density for risk estimation | CrowdVision AI, IEEE-format paper |
+
 | **Real-time vision** | Multi-camera anomaly detection | Multi-Camera Anomaly Detection |
 | **Systems and compilers** | Compilation stages and optimization passes | Mini Compiler |
 | **Full-stack delivery** | Flask backend with React dashboard | CrowdVision AI |
@@ -127,6 +129,7 @@ flowchart LR
 `Python` `LangChain` `FAISS` `Hugging Face` `Ollama` `Gemma 3`
 
 - Ingests PDFs, chunks, embeds, retrieves semantically
+
 - Context-grounded generation on a **fully local** LLM
 - Ships with **retrieval and faithfulness evaluation**
 
@@ -160,6 +163,7 @@ flowchart LR
 - Applies **optimization passes** to improve generated output
 <!-- ADD: 1-2 specific bullets, e.g. which passes you implemented -->
 
+
 [![Repo](https://img.shields.io/badge/VIEW%20REPOSITORY-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyasgowda23cse-crypto)
 
 </td>
@@ -192,6 +196,7 @@ flowchart LR
 
 ### Architecture: CrowdVision AI
 
+
 ```mermaid
 flowchart LR
     A[Video] --> B[YOLO detect] --> C[DeepSORT track] --> D[Density + movement] --> E[LSTM] --> F[Risk score] --> G[Flask API] --> H[React dashboard]
@@ -222,6 +227,7 @@ flowchart LR
 <summary><b>Why track people instead of only counting them?</b></summary>
 <br/>A count says how many people are there. Tracking says where they are going, and crowd risk lives in movement.
 </details>
+
 
 ---
 
@@ -254,6 +260,7 @@ flowchart LR
 | **Evaluation** | Systematic LLM evaluation methods |
 | **Agents** | AI agents and agentic workflows |
 | **Engineering** | Production-grade Python, Linux, open source |
+
 
 ---
 
