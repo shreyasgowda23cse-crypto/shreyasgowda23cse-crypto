@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0c4a6e,100:22d3ee&height=150&section=header" width="100%" alt=""/>
@@ -94,12 +95,11 @@ Every skill below is tied to something I actually built.
 | **Retrieval (RAG)** | Chunking, embeddings, semantic search, grounded generation | PDF RAG Question Answering |
 | **LLM evaluation** | Separate retrieval and faithfulness measurement | PDF RAG Question Answering |
 | **Local LLM serving** | Gemma 3 on Ollama, no external API | PDF RAG Question Answering |
-| **Detection and tracking** | YOLO detection with DeepSORT identity tracking | CrowdVision AI |
-| **Sequence modelling** | LSTM over movement and density for risk estimation | CrowdVision AI, IEEE-format paper |
-
+| **Detection and tracking** | YOLO detection with DeepSORT identity tracking | Stampede Risk Estimation AI |
+| **Sequence modelling** | LSTM over movement and density for risk estimation | Stampede Risk Estimation AI, IEEE-format paper |
 | **Real-time vision** | Multi-camera anomaly detection | Multi-Camera Anomaly Detection |
 | **Systems and compilers** | Compilation stages and optimization passes | Mini Compiler |
-| **Full-stack delivery** | Flask backend with React dashboard | CrowdVision AI |
+| **Full-stack delivery** | Flask backend with React dashboard | Stampede Risk Estimation AI |
 
 <br/>
 
@@ -129,7 +129,6 @@ flowchart LR
 `Python` `LangChain` `FAISS` `Hugging Face` `Ollama` `Gemma 3`
 
 - Ingests PDFs, chunks, embeds, retrieves semantically
-
 - Context-grounded generation on a **fully local** LLM
 - Ships with **retrieval and faithfulness evaluation**
 
@@ -138,16 +137,17 @@ flowchart LR
 </td>
 <td width="50%" valign="top">
 
-### 02 · CrowdVision AI
-*From raw camera footage to a crowd-risk signal.*
+### 02 · Stampede Risk Estimation AI
+*From crowd video analysis to real-time stampede risk estimation.*
 
-`Python` `YOLO` `DeepSORT` `LSTM` `Flask` `React`
+`Python` `YOLO` `DeepSORT` `LSTM` `Flask` `React` `Computer Vision`
 
-- Detects, counts and **tracks people across frames**
-- Models density and movement over time with an LSTM
-- Estimates **stampede risk**, served by Flask to a React dashboard
+- Detects, counts and tracks people across video frames.
+- Analyses crowd density, movement patterns and spatiotemporal features.
+- Estimates stampede risk using multi-factor risk analysis.
+- Provides a React dashboard powered by a Flask backend.
 
-[![Repo](https://img.shields.io/badge/VIEW%20REPOSITORY-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyasgowda23cse-crypto/CrowdVision-AI)
+[![Repo](https://img.shields.io/badge/VIEW%20REPOSITORY-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyasgowda23cse-crypto/Stampede_RIsk_Estimation_New-main)
 
 </td>
 </tr>
@@ -162,7 +162,6 @@ flowchart LR
 - Compiles source code through multiple stages
 - Applies **optimization passes** to improve generated output
 <!-- ADD: 1-2 specific bullets, e.g. which passes you implemented -->
-
 
 [![Repo](https://img.shields.io/badge/VIEW%20REPOSITORY-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreyasgowda23cse-crypto)
 
@@ -194,8 +193,7 @@ flowchart LR
     I --> J{{Evaluate: retrieval + faithfulness}}
 ```
 
-### Architecture: CrowdVision AI
-
+### Architecture: Stampede Risk Estimation AI
 
 ```mermaid
 flowchart LR
@@ -207,6 +205,7 @@ flowchart LR
 ## Research
 
 **Stampede Risk Estimation Through Crowd Movement and Spatiotemporal Analysis**
+
 *IEEE-format paper, co-authored with my project team.* Estimating stampede risk from how a crowd moves over time, not from a headcount alone.
 
 ---
@@ -227,7 +226,6 @@ flowchart LR
 <summary><b>Why track people instead of only counting them?</b></summary>
 <br/>A count says how many people are there. Tracking says where they are going, and crowd risk lives in movement.
 </details>
-
 
 ---
 
@@ -260,7 +258,6 @@ flowchart LR
 | **Evaluation** | Systematic LLM evaluation methods |
 | **Agents** | AI agents and agentic workflows |
 | **Engineering** | Production-grade Python, Linux, open source |
-
 
 ---
 
